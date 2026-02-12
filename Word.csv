@@ -1,0 +1,369 @@
+﻿Nro;Fecha;Inglés;Español;Español2;Ejemplo;Buenas;Malas;Tot
+1;09/04/2025;abide;cumplir;acatar;;0;0;0
+2;08/08/2024;accomplish;realizar;cumplir;;0;0;0
+3;13/03/2024;Accurate;Preciso;;;2;2;0
+4;10/08/2024;Acknowledgment;conocimiento;;;0;0;0
+5;14/05/2024;Actually;Realmente;;de hecho, realmente (para dar énfasis);0;2;-2
+6;13/03/2024;Ail;Afligir;Estar enfermo;;0;2;-2
+7;26/06/2024;Although;a pesar de;aunque;;0;2;-2
+8;29/06/2025;amass;acumular;;;0;0;0
+9;18/03/2024;Amenities;Comodidades;;;0;3;-3
+10;26/06/2024;amid;en medio de;;;0;1;-1
+11;28/07/2024;anchoring;anclaje;;;0;0;0
+12;14/10/2024;anger;ira;enojo;;0;0;0
+13;21/03/2024;Annoy;enojar;molestar;;0;0;0
+14;09/04/2025;apart from;a parte de ;;;0;0;0
+15;09/04/2025;apparel;ropa;;;0;0;0
+16;03/07/2024;appeal;Apelar;;;0;0;0
+17;14/05/2024;Appliance;aparatos;;;4;0;4
+18;13/03/2024;Approach;Enfoque;aproximación;;3;0;3
+19;08/08/2024;arise;alcanzar;surgir;;0;0;0
+20;03/07/2024;astonishing ;asombroso;sorprendente;;0;0;0
+21;13/03/2024;Attended;Asistió;;;0;2;-2
+22;06/07/2025;barrier;barrera;;;0;0;0
+23;06/06/2024;be aware;estar consciente;ser consciente;;4;1;3
+24;06/06/2024;be concerned;estar preocupado;;;0;0;0
+25;28/07/2024;became;se convirtió;convertirse;;0;0;0
+26;08/08/2024;bending;doblar;;;0;0;0
+27;18/03/2024;Beverage;Bebida;;;4;0;4
+28;10/08/2024;Beyond;más allá;;;0;0;0
+29;06/06/2024;bias;prejuicio;sesgo;;0;1;-1
+30;06/06/2024;bind;unir;;;1;1;0
+31;23/08/2024;blame;culpa;;;0;0;0
+32;26/06/2024;blaze;resplandor;arder;;0;0;0
+33;08/08/2024;BLEACHING;blanqueando;;;0;0;0
+34;29/09/2024;bold;audaz;acentuado;;0;0;0
+35;13/03/2024;Boldness;Audacia;atrevimiento;;0;3;-3
+36;26/06/2024;bolster;reforzar;;;0;0;0
+37;10/08/2024;Booster;mejorar;;;0;0;0
+38;21/03/2024;Bother;Molestar;;;0;3;-3
+39;06/06/2024;bounds onto the stage;salta al escenario;;;0;0;0
+40;08/08/2024;breadth;amplitud;;;0;0;0
+41;29/09/2024;breakthrough;descubrimiento;avance;;0;0;0
+42;06/06/2024;bundle;manojo;paquete;;0;1;-1
+43;06/06/2024;Bundling;agrupación;;;1;1;0
+44;28/07/2024;buried;enterrado;;;0;0;0
+45;08/08/2024;bursts;exploción;;;0;0;0
+46;06/07/2025;buy-in;adquirir;;;0;0;0
+47;08/08/2024;captain;capitán;;;0;0;0
+48;26/06/2024;Caveat;advertencia;;;1;1;0
+49;14/05/2024;Clothes;Ropa;;;0;0;0
+50;14/05/2024;Cloud;Nube;;;0;0;0
+51;14/05/2024;Clout;Influencia;Poder;the left party have lost their clout;2;2;0
+52;18/03/2024;Clumsy;Torpe;;;4;0;4
+53;14/10/2024;coalesce;fusionarse;;;0;0;0
+54;08/08/2024;cognition;cognición;;;0;0;0
+55;08/08/2024;comprise;comprender;;;0;0;0
+56;06/06/2024;conscious;consciente;;;2;1;1
+57;14/05/2024;Contagious;Contagioso;;;3;0;3
+58;06/06/2024;content;contenido;;;1;0;1
+59;13/03/2024;Contraption;Artilugio;;;0;4;-4
+60;06/06/2024;convey;transmitir;comunicar;;0;2;-2
+61;08/08/2024;counterintuitively;contraintuitivamente;;;0;0;0
+62;13/03/2024;Courage;Coraje;Valentía;;1;0;1
+63;14/05/2024;Current;Actual;;;2;0;2
+64;18/03/2024;Dabble;Salpicar;;;1;1;0
+65;15/07/2024;dare;atrevimiento;;;0;0;0
+66;29/06/2025;daunting ;desalentador;;;0;0;0
+67;13/03/2024;Day-off;Día libre;;;4;0;4
+68;28/07/2024;deceptively;engañosamente;;;0;0;0
+69;06/07/2025;delve;profundizar;ahondar;;0;0;0
+70;26/06/2024;demise;desaparición;fallecimiento;;1;2;-1
+71;23/08/2024;depict;representar;pintar;;0;0;0
+72;06/06/2024;deserve;merecer;;;0;1;-1
+73;14/05/2024;Devices;Dispositivos;;;3;0;3
+74;20/08/2024;drag;arrastrar;;;0;0;0
+75;06/06/2024;dull;aburrido;;;1;3;-2
+76;15/07/2024;dupe;engañar;engaño;;0;0;0
+77;14/10/2024;elicit;provocar;;;0;0;0
+78;13/03/2024;Embody;Encarnar;;;2;0;2
+79;03/07/2024;Embrace;Abarcar;abrazar;;0;0;0
+80;13/03/2024;Emcompass;Abarcar;Incluir;;0;2;-2
+81;26/06/2024;encourage;fomentar;estimular;;0;0;0
+82;26/06/2024;endeavor;esfuerzo;esforzarse;;0;0;0
+83;29/06/2025;ends up;terminar;parar;;0;0;0
+84;08/08/2024;enhanced;mejorado;intensificar;;0;0;0
+85;03/06/2024;enshrin;Consagrar;;;0;1;-1
+86;29/06/2025;equate;equiparar;igualar;;0;0;0
+87;20/08/2024;equities;acciones;integridad;;0;0;0
+88;14/05/2024;Even;Incluso;par;incluso, aún (para dar énfasis);0;4;-4
+89;26/06/2024;Ever;Siempre;Nunca;;1;1;0
+90;08/08/2024;evolve;evolucionar;;;0;0;0
+91;08/08/2024;extent;contiene;;;0;0;0
+92;26/06/2024;Fare;Tarifa;;;0;0;0
+93;19/06/2024;Faring;Yendo;Realizando bien o mal;;1;0;1
+94;29/05/2024;Fate;Destino;;;3;3;0
+95;28/07/2024;feared;temido;temer;;0;0;0
+96;21/03/2024;Flatmates;Compañeros de piso;;;1;1;0
+97;28/07/2024;flawless;impecable;perfecto;;0;0;0
+98;06/06/2024;Follow up;hacer seguimiento;seguir;;4;0;4
+99;08/08/2024;forebears;antepasados;;;0;0;0
+100;26/06/2024;forgo;abstenerse de;abandonar;;0;1;-1
+101;08/08/2024;further enhance;más prospero;;;0;0;0
+102;20/08/2024;Furthermore;Además;;;0;0;0
+103;08/08/2024;gathered;reunido;;;0;0;0
+104;13/03/2024;Gauge ;Medir;;medir, calibrar.  Indicador;0;1;-1
+105;13/03/2024;Gig worker;Trabajador temporal;Trabajador a contrata;trabajadores temporales o independientes;0;0;0
+106;03/06/2024;gloom;Oscuridad;Pesimismo;;0;0;0
+107;21/03/2024;Gosip;Chisme;;;4;0;4
+108;18/03/2024;Granny;Abuelita;;;2;0;2
+109;09/09/2024;grief;dolor;pesar;;0;0;0
+110;28/07/2024;grievance;reclamo;queja;;0;0;0
+111;15/07/2024;Grooming;Aseo;;;0;0;0
+112;18/03/2024;Guess what;Adivina qué;;;3;0;3
+113;13/03/2024;Gum disease;Enfermedad de las encías;;;4;1;3
+114;13/03/2024;Gut;Estomacal;;;0;0;0
+115;06/07/2025;hamper;obstaculiza;;;0;0;0
+116;13/03/2024;Hardly;Difícilmente;;;1;2;-1
+117;06/06/2024;harm;dañar;;;0;2;-2
+118;06/07/2025;harmful;perjudicial;;;0;0;0
+119;14/05/2024;Harness;Aprovechar;;;3;0;3
+120;13/03/2024;Heal;Sanar;;;2;1;1
+121;13/03/2024;Hear;Oir;;;2;0;2
+122;13/03/2024;Heard;Oí;Escuchó;;3;0;3
+123;28/07/2024;hence;por lo tanto;;;0;0;0
+124;08/08/2024;high seas;alta mar;;;0;0;0
+125;13/03/2024;High-stake;Alto riesgo;;;0;2;-2
+126;14/10/2024;hindered;obstaculizado;;;0;0;0
+127;18/03/2024;Hooked;Enganchado;;;3;2;1
+128;18/03/2024;Housekeeping;Limpieza interna;trabajo doméstico;;0;0;0
+129;13/03/2024;Hover;Flotar;;;3;1;2
+130;18/03/2024;Human being;Persona;Ser Humano;"A person; a member of the species Homo sapiens.";1;1;0
+131;13/03/2024;Impair;Perjudicar;Dañar;;3;1;2
+132;08/08/2024;impoverish;empobrecer;;;0;0;0
+133;29/06/2025;in a nutshell;en pocas palabras;;;0;0;0
+134;06/06/2024;indeed;en efecto;de hecho;;2;2;0
+135;08/08/2024;instill;inculcar;;;0;0;0
+136;20/08/2024;issue;asunto;problema;;0;0;0
+137;08/08/2024;keep up;mantener;;;0;0;0
+138;28/07/2024;knit;tejido;;;0;0;0
+139;15/07/2024;laid;establecido;;;0;0;0
+140;26/06/2024;largely;en gran parte;largamente;;0;1;-1
+141;28/07/2024;leak;filtrar;fuga;;0;0;0
+142;26/06/2024;left party;partido de izquierda;;;1;0;1
+143;26/06/2024;left wind;partido de izquierda;;;1;0;1
+144;13/03/2024;Leverage;Aprovechar;;;1;2;-1
+145;09/04/2025;lid;tapa;;;0;0;0
+146;26/06/2024;Life Spans;Esperanza de vida;;;2;0;2
+147;18/03/2024;Likely;Probablemente;probable;Probably going to happen or be true.;3;0;3
+148;09/04/2025;lingering;persistente;;;0;0;0
+149;28/07/2024;litany;letanía;;;0;0;0
+150;08/08/2024;literature;literatura;;;0;0;0
+151;21/03/2024;Litter;Ensuciar;;desperdicio.   Ensuciar;0;1;-1
+152;09/04/2025;live streams;transmisiones en vivo;;;0;0;0
+153;19/06/2024;Loom;Surgir;Amenazar;;0;1;-1
+154;08/08/2024;luminary;iluminado;experto;;0;0;0
+155;06/07/2025;mampower;mano de obra;poder;;0;0;0
+156;26/06/2024;maverick;disidente;;;0;0;0
+157;14/05/2024;Mess;desorden;ensuciar;;0;1;-1
+158;08/08/2024;mildew;moho;;;0;0;0
+159;26/06/2024;misread;mal interpretar;;;1;0;1
+160;20/08/2024;Moreover;Además;;;0;0;0
+161;08/08/2024;myriad;grupo;;;0;0;0
+162;26/06/2024;neat;ordenado;limpio;;0;0;0
+163;18/03/2024;Nevertheless;Sin embargo;no obstante;;6;0;6
+164;09/04/2025;not well done;no está bien hecho;;;0;0;0
+165;10/08/2024;Notch;no;;;0;0;0
+166;14/05/2024;Nowadays;Actualmente;hoy en día;actualmente, hoy en día;1;1;0
+167;05/06/2024;nuance;Matiz;Pulverizador;the effect of the music is nuanced by the social situation of listeners;2;1;1
+168;29/06/2025;odd;impar;;;0;0;0
+169;10/08/2024;Ongoing;en marcha;;;0;0;0
+170;26/06/2024;Outrage;Indignación;;;0;1;-1
+171;28/07/2024;outstanding;sobresaliente;;;0;0;0
+172;13/03/2024;Overall;En general;total;general, en conjunto, total;0;0;0
+173;28/07/2024;overarching;general;;;0;0;0
+174;12/06/2024;Overcome;Superar;Vencer;;0;3;-3
+175;06/07/2025;overloaded;sobrecargado;;;0;0;0
+176;28/07/2024;overwhelmed;abrumado;agobiar;;0;0;0
+177;08/08/2024;pace;ritmo;paso;;0;0;0
+178;26/06/2024;paid off;dio sus frutos;pagado;;0;0;0
+179;09/04/2025;perish;perecer;;;0;0;0
+180;08/08/2024;perishing;percibiendo;;;0;0;0
+181;08/08/2024;pervasive;generalizado;penetrante;;0;0;0
+182;21/03/2024;Pet peeve;Molestia;;molestia (informal);2;2;0
+183;10/08/2024;Politely;políticamente;cortésmente;;0;0;0
+184;03/06/2024;poll;Encuesta;;;1;0;1
+185;06/06/2024;predictably;predeciblemente;;;3;1;2
+186;18/03/2024;Proper;Adecuado;;;6;0;6
+187;18/03/2024;punctuary;Puntual;;;4;1;3
+188;21/03/2024;Quote;Citar;Cita;;2;1;1
+189;28/07/2024;raided;asaltado;;;0;0;0
+190;13/03/2024;Railrod;Línea de tren;Línea del tren;;1;2;-1
+191;28/07/2024;rather;más bien;;;0;0;0
+192;26/06/2024;rather than;en vez de;en lugar de;;0;1;-1
+193;08/08/2024;realization;darse cuenta;realización;;0;0;0
+194;03/06/2024;Reap;Recoger;Cosechar;;0;1;-1
+195;03/06/2024;Reckon;Contar;Calcular;;0;3;-3
+196;06/06/2024;recur;repetirse;Repetir;;1;3;-2
+197;20/08/2024;regard;respecto;considerar;;0;0;0
+198;26/06/2024;regardless;independientemente;;;0;1;-1
+199;26/06/2024;reluctant;reacio;;;0;0;0
+200;26/06/2024;rely;confiar;;;0;1;-1
+201;08/08/2024;rid of;dejar;deshacerse de;;0;0;0
+202;28/07/2024;ridden;montado;;;0;0;0
+203;08/08/2024;rinse thoroughly and clean with dishwashing liquid;remojar y limpiar con lavaloza;;;0;0;0
+204;13/03/2024;Roundabout;Rotonda;;;3;0;3
+205;08/08/2024;sapient;pensante;sapiente;;0;0;0
+206;21/03/2024;Saying;Dicho;;;2;0;2
+207;03/07/2024;scam;estafa;;;1;0;1
+208;10/08/2024;Scope;ámbito;;;0;0;0
+209;28/07/2024;seal;sello;;;0;0;0
+210;13/03/2024;Sewer systems;Sistemas de alcantarillado;;;0;0;0
+211;08/08/2024;shield;escudo;;;0;0;0
+212;26/06/2024;Shrink;Encoger;;;0;1;-1
+213;13/03/2024;Sightseeing;Visita turística;Pasear;;0;1;-1
+214;28/07/2024;simple stated;simple enunciado;;;0;0;0
+215;08/08/2024;skew;sesgar;;;0;0;0
+216;29/06/2025;skewed;sesgado;;;0;0;0
+217;10/08/2024;Skill;habilidad;;;0;0;0
+218;08/08/2024;skillfully;hábilmente;;;0;0;0
+219;15/07/2024;slander;calumnia;;;0;0;0
+220;29/06/2025;slap dab;palmada;;;0;0;0
+221;13/03/2024;Sleepover;Fiesta de pijamas;Fiesta en pijamas;;0;2;-2
+222;15/07/2024;sluggish;lento;;;0;0;0
+223;09/09/2024;sorrow;tristeza;;;0;0;0
+224;28/07/2024;spark;chispa;;;0;0;0
+225;06/07/2025;spill;derramar;;;0;0;0
+226;26/06/2024;spur;estimular;;When I see a lemon it spurs my salivate glandules;0;0;0
+227;08/08/2024;stain;mancha;;;0;0;0
+228;26/06/2024;Stark;Rigido;crudos;;0;0;0
+229;03/06/2024;steady ;Estable;;;1;0;1
+230;06/07/2025;streamline;coordinar;linea de corriente;;0;0;0
+231;15/07/2024;striking;sorprendentes;;;0;0;0
+232;23/08/2024;strippe;desnuda;;;0;0;0
+233;28/07/2024;striving;esforzado;;;0;0;0
+234;29/06/2025;stuff;cosas;;;0;0;0
+235;26/06/2024;subtle;sutil;;;0;0;0
+236;06/06/2024;suppliers;proveedores;;;1;0;1
+237;10/08/2024;Syllable;Sílaba;;;0;0;0
+238;06/07/2025;tackle;abordar;aparejo;;0;0;0
+239;14/10/2024;tap into;aprovechar;;;0;0;0
+240;26/06/2024;tell off;retar;;;1;0;1
+241;06/06/2024;Therefore;por lo tanto;;;0;1;-1
+242;13/03/2024;Thread;Hilo;;;3;0;3
+243;19/06/2024;Threat;Amenaza;;;0;0;0
+244;15/07/2024;thrive;prosperar;florecer;;0;0;0
+245;08/08/2024;Through an Era of Exponential Change;a través de una era de cambio exponencial;;;0;0;0
+246;20/08/2024;Throughout;A lo largo de;;;0;0;0
+247;13/03/2024;Thunderstorm;Tormenta;;;0;0;0
+248;26/06/2024;Thus;De este modo;Así;;0;1;-1
+249;08/08/2024;tier;nivel;;;0;0;0
+250;13/03/2024;Tight;Ajustado;;;2;1;1
+251;13/03/2024;Tighten;Apretar;;;0;4;-4
+252;08/08/2024;Lead ;liderar;;;0;0;0
+253;29/06/2025;Top-tier school;Escuela de primer nivel;;;0;0;0
+254;28/07/2024;toting;cargando;;;0;0;0
+255;26/06/2024;townhall;municipalidad;;;1;0;1
+256;05/06/2024;treadmill;Trotadora;;;1;3;-2
+257;18/03/2024;Trump;Triunfo;;;4;0;4
+258;29/06/2025;turn out;apagar;resulta;;0;0;0
+259;26/06/2024;ultimately;a la larga;por último;;0;0;0
+260;08/08/2024;umami;sabor de glutamato monosódico;;;0;0;0
+261;28/07/2024;uncompromising;inflexible;;;0;0;0
+262;08/08/2024;undergo;sufrir;Someterse;;0;0;0
+263;08/08/2024;understandably;comprensiblemente;;;0;0;0
+264;14/10/2024;unfold;desplegarse;;;0;0;0
+265;08/08/2024;unleash;desatar;;;0;0;0
+266;14/10/2024;unpleasant;desagradable;displacentero;;0;0;0
+267;26/06/2024;unscathed;ileso;indemne;;0;0;0
+268;18/03/2024;Upon;Sobre;;sobre, a, encima de ;2;0;2
+269;21/03/2024;Volcanic eruption;Erupción volcánica;;;0;0;0
+270;08/08/2024;What It Takes ;que considera;que comprende;;0;0;0
+271;26/06/2024;whereas;mientras;;;0;0;0
+272;09/04/2025;whipsawed;sacudido;;;0;0;0
+273;23/08/2024;wholl;total;;;0;0;0
+274;13/03/2024;Will;Voluntad;deseo;a stupendous effort of will;0;2;-2
+275;13/03/2024;Willing;Dispuesto;Preparado;he was quite willing to compromise;0;1;-1
+276;21/03/2024;Winsdom;Sabiduría;;;2;1;1
+277;21/03/2024;Wise;Inteligente;Sabio;;5;1;4
+278;26/06/2024;worthwhile;vale la pena;;;0;0;0
+279;03/08/2024;worthy;valioso;digno;;0;0;0
+280;15/07/2024;yearning;anhelo;;;0;0;0
+281;09/07/2025;stifle;reprimir;;;0;0;0
+282;09/07/2025;Overlooked;pasar por alto;;;0;0;0
+283;01/09/2025;Framework;Marco;;;0;0;0
+284;01/09/2025;Overview;Resumen;;;0;0;0
+285;01/09/2025;Breaking down;Desglosando;;;0;0;0
+286;01/09/2025;Empower action;Empoderar la acción;;;0;0;0
+287;01/09/2025;Anchor;Anclaje;;;0;0;0
+288;01/09/2025;Desire;Deseo;;;0;0;0
+289;01/09/2025;Enable;Habilitar;;;0;0;0
+290;01/09/2025;To be tasked with;Asignar la tarea;;;0;0;0
+291;01/09/2025;Delve;Profundizar;;;0;0;0
+292;01/09/2025;Harmful;Perjudicial;;;0;0;0
+293;01/09/2025;Restraining;Restringiendo;;;0;0;0
+294;01/09/2025;Hinder;Obstaculizando;;;0;0;0
+295;01/09/2025;Legacy;Legado;;;0;0;0
+296;01/09/2025;Leverage;Apalancamiento;;;0;0;0
+297;01/09/2025;System Overhaul;Revisión del sistema;;;0;0;0
+298;01/09/2025;Relies;Depende de;;;0;0;0
+299;01/09/2025;Overruns;Excesos;;;0;0;0
+300;01/09/2025;Aim;Apuntar;;;0;0;0
+301;01/09/2025;Roll out;Implementar;;;0;0;0
+302;01/09/2025;Outlines;Esboza;;;0;0;0
+303;01/09/2025;Hindering;Obstaculizando;;;0;0;0
+304;01/09/2025;Thorough ;A fondo;;;0;0;0
+305;01/09/2025;Fork-in-the-road;Bifurcación en el camino;;;0;0;0
+306;01/09/2025;Harm;Daño;;;0;0;0
+307;01/09/2025;Hunt down;Buscar;;;0;0;0
+308;01/09/2025;Hype;Exageración;;;0;0;0
+309;01/09/2025;Fulcrum;Punto de Apoyo;;;0;0;0
+310;01/09/2025;Sobering;Aleccionar;;;0;0;0
+311;01/09/2025;Strain;Tensión;;;0;0;0
+312;01/09/2025;Ripple;Ondulación;;;0;0;0
+313;01/09/2025;Drift;Deriva;;;0;0;0
+314;01/09/2025;Thrive;Prosperar;;;0;0;0
+315;27/10/2025;What It Takes ?;¿Qué se necesita?;;;0;0;0
+316;27/10/2025;Upheaval;Agitación;;;0;0;0
+317;27/10/2025;Unrest;Inquietud;;;0;0;0
+318;27/10/2025;Unfold;Desplegar;;;0;0;0
+319;27/10/2025;Tending;Cuidando;;;0;0;0
+320;27/10/2025;Footprints;Huellas;;;0;0;0
+321;27/10/2025;Excerpts ;Extractos;;;0;0;0
+322;27/10/2025;Cope;Lidiar;;;0;0;0
+323;27/10/2025;Endured;Soportado;;;0;0;0
+324;27/10/2025;Furthermore;Además;;;0;0;0
+325;27/10/2025;Burden;Carga;;;0;0;0
+326;27/10/2025;Grappling ;Lidiando;;;0;0;0
+327;27/10/2025;Retaliation;Represalias;;;0;0;0
+328;27/10/2025;Lay ;Yacía;;;0;0;0
+329;27/10/2025;Beyond;Más allá;;;0;0;0
+330;14/11/2025;Strife;Conflicto;Tensión, Enfrentamiento;;0;0;0
+331;14/11/2025;Hustled;Apresurado;;;0;0;0
+332;14/11/2025;full-blown;En toda su plenitud;;;0;0;0
+333;14/11/2025;Rapport;Buena relación;Entendimiento;;0;0;0
+334;14/11/2025;Rut;Rutina;;;0;0;0
+335;14/11/2025;striking ;Llamativa;;;0;0;0
+336;14/11/2025;spotting;Punteo;;;0;0;0
+337;14/11/2025;leap;salto;;;0;0;0
+338;14/11/2025;scaffolding ;Andamiaje;;;0;0;0
+339;14/11/2025;handovers;traspasos;;;0;0;0
+340;14/11/2025;flaw;Defecto;;;0;0;0
+341;14/11/2025;Shed;Cobertizo;Derramar;;0;0;0
+342;14/11/2025;thrive;Prosperar;;;0;0;0
+343;13/01/2026;rewarding;Provechoso;Reconfortante;it's rewarding to complete a challenge ;0;0;0
+344;13/01/2026;worthwhile;vale la pena;;it's rewarding to complete a challenge and worthwhile to intent it.  ;0;0;0
+345;13/01/2026;Leap;Saltar;;It isn't good leaping the challenge.;0;0;0
+346;13/01/2026;dunno;i don't know;;I dunno astrophisic.;0;0;0
+347;13/01/2026;bounce;rebotar;;the ball bounced on the wall;0;0;0
+348;13/01/2026;tweak;ajustar;pellizcar;I tweak myself my arm to realise if I was sleeping;0;0;0
+349;14/01/2026;dice;dado;;One of the dice show a 6.;0;0;0
+350;14/01/2026;tackle;abordar;;At the first, think how to decompose the problem in little parts and then, tackle the programming;0;0;0
+351;14/01/2026;come up with;presentar;proponer;I came up with the total presentation ;0;0;0
+352;14/01/2026;hassle;molestia;;i take the hassle to wash de dishes;0;0;0
+353;14/01/2026;handy;práctico;;It's very handy to put the things in the same place;0;0;0
+354;14/01/2026;attain;alcanzar;;Every time we attain the high score, the high score change.;0;0;0
+355;14/01/2026;flaw;defecto;;I find a flaw in the program;0;0;0
+356;14/01/2026;burden;carga;gravamen;if you keep open the file then you the system has a burden not useful.;0;0;0
+357;14/01/2026;grokked;asimilada;;you need to restudy the matters for grokked it;0;0;0
+358;14/01/2026;glimpse;vistazo;mirada ligera;I just reached a glimpse about llm in diploma;0;0;0
+359;14/01/2026;chuncks;trozos;fragmentos;A piece of paper.  A chunks of paper;0;0;0
+360;02/02/2026;slightly off mark;Un poco fuera de lugar;;His comments was slightly off mark;0;0;0
+361;02/02/2026;feats;Hazañas;;Great feats are told about the patriarchs of the Bible;0;0;0
+362;02/02/2026;haunts;Lugares encantados;;Disney is a haunt;0;0;0
+363;02/02/2026;Hang Out;Quedar;Pasar el rato;We went to the park to hang out with our dog;0;0;0
+364;05/02/2026;get by;Sobrevivir;Salir Adelante;My finger got by, of a mayor cut;0;0;0
+365;05/02/2026;Strive;Esfuérzate;;Strive and be brave;0;0;0
+366;10/02/2026;willingness ;Voluntad;;You must have a hard willingness to leave ahead;0;0;0
+367;10/02/2026;harness;Aprovechar;;Harness the issues to innovate;0;0;0
+368;10/02/2026;to chance;al azar;;The chance lies in having skills and being in the right place;0;0;0
